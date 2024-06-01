@@ -7,4 +7,6 @@ In general, if the WiFi AP has more than 512KB RAM and 8GB storage, you can run 
 
 [Adtran booting SDG 8734v from USB](https://github.com/jcdutton/linux-bpi/wiki/Adtran-SDG%E2%80%908734v-booting-from-USB)
 
+[SFP and SFP Transceiver - Here be dragons](https://github.com/jcdutton/linux-bpi/wiki/SFP-and-SFP---Transceiver)
+
 
